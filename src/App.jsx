@@ -15,6 +15,10 @@ import Contact from "./pages/Contact";
 import Services from "./pages/Services";
 import Gallery from "./pages/Gallery";
 import Property from "./pages/Property";
+import ConsultationPopup from "./components/ui/ConsultationPopup";
+import ScrollTopButton from "./components/ui/ScrollTopButton";
+import WhatsappButton from "./components/ui/WhatsappButton";
+import Chatbot from "./components/ui/Chatbot";
 
 function App() {
   return (
@@ -22,6 +26,8 @@ function App() {
       {/* <Preloader /> */}
 
       <PreloaderOne />
+
+      <ConsultationPopup />
 
       <ScrollToTop />
 
@@ -37,6 +43,12 @@ function App() {
         <Route path="/blog" element={<Blog />} />
         <Route path="/contact" element={<Contact />} />
       </Routes>
+
+      <WhatsappButton />
+
+      <ScrollTopButton />
+
+      <Chatbot />
 
       <Footer />
     </>
